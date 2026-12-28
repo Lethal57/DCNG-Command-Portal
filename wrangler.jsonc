@@ -1,0 +1,18 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  "name": "dcng-command-portal",
+  "main": "worker.py",
+  "compatibility_date": "2026-12-28",
+  "compatibility_flags": ["python_workers", "nodejs_compat"],
+  "hyperdrive": [
+    {
+      "binding": "HYPERDRIVE",
+      "id": "REPLACE_WITH_YOUR_HYPERDRIVE_ID"
+    }
+  ],
+  "assets": {
+    "directory": "./static/",
+    "binding": "ASSETS",
+    "run_worker_first": true
+  }
+}

@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<a class="back" href="{{ url_for('press') }}">← All press releases</a><article class="article"><span class="eyebrow">{{ item.created_at.strftime("%B %d, %Y") }}</span><h1>{{ item.title }}</h1><p class="lead">{{ item.summary }}</p><div class="article-body">{{ item.body }}</div></article>{% endblock %}

@@ -1,0 +1,18 @@
+[project]
+name = "dcng-command-portal"
+version = "2.0.0"
+description = "D.C. National Guard community command portal for Cloudflare Workers"
+requires-python = ">=3.12"
+dependencies = [
+    "Flask==3.1.1",
+    "Flask-SQLAlchemy==3.1.1",
+    "Flask-Login==0.6.3",
+    "Flask-WTF==1.2.2",
+    "pg8000==1.31.2",
+]
+
+[dependency-groups]
+dev = [
+    "workers-py",
+    "workers-runtime-sdk",
+]
